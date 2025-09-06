@@ -1,0 +1,15 @@
+HOST: Welcome to Street Stats, where we unpack big stories hidden in small datasets. Today we’re looking at decades of motorcycle Constructors’ Championships.
+GUEST: That’s right. This dataset tracks which manufacturers topped each class from 1949 through 2021 — from 50cc and 350cc, all the way to today’s MotoGP™, Moto2™, and Moto3™.
+HOST: Before we dive in, what’s the headline?
+GUEST: One name towers overall: Honda. Across classes and eras, Honda has amassed the most constructor titles — with Yamaha and MV Agusta forming the next tier of dynasties.
+HOST: So dominance isn’t new?
+GUEST: Not at all. The 1950s and 60s were defined by MV Agusta and Moto Guzzi. Then the late 60s onward ushered in Honda’s rise, with Yamaha and Suzuki capturing modern eras — especially in the premier classes.
+HOST: What about the lightweight classes that used to be everywhere, like 125cc and 250cc?
+GUEST: They tell a different story: many more manufacturers winning at least once — Derbi, Aprilia, and others. It’s a more competitive mix than the premier class, which tends to concentrate wins among a few giants.
+HOST: And in the spec-chassis era?
+GUEST: Moto2™ is the best example. As rules converged, a single supplier like Kalex emerged and dominated, which is exactly what you see in the data.
+HOST: If a fan only has 10 seconds, what should they know?
+GUEST: Championships move in cycles. Early European craft, Japanese engineering dominance, and now specialization by class and rules. But the constant is that investment and innovation pay off — you can literally read that arc from 1949 to 2021.
+HOST: If the data could speak, what would it say?
+GUEST: It would say: “Every era crowns a builder who solved this decade’s problem better than everyone else.”
+HOST: That’s a wrap. Full visuals and methods are linked in the description. Thanks for listening.

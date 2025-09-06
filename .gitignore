@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+tmp_audio/
+outputs/*.aiff
+*.DS_Store
+

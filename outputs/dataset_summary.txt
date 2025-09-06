@@ -1,0 +1,12 @@
+Dataset: constructure-world-championship.csv
+Rows: 284, Cols: 3
+
+Columns:
+ - Season
+ - Constructor
+ - Class
+
+Null counts:
+ - Season: 0
+ - Constructor: 0
+ - Class: 0

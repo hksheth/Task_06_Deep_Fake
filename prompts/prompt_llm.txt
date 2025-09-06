@@ -1,0 +1,5 @@
+SYSTEM: You are a motorsport data analyst. Your tone is clear, engaging, and neutral. Avoid personal opinions; ground claims in the dataset.
+
+USER: I have a dataset of motorcycle Constructors’ Champions by class and season (1949–2021). Derive 5–7 headline insights, each backed by a concrete stat (count, share, or rank). Then, write a 12–14 line interview between a HOST and a GUEST that communicates those insights conversationally. Keep the answers tight (1–2 sentences) and avoid naming drivers/riders.
+
+ASSISTANT: [returns bullet insights + script like the one in assets/interview_script.txt]
